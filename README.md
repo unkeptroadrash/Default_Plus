@@ -1,3 +1,6 @@
+# Archived
+Apparently it's against TOS to do this kind of thing which is a bummer.
+
 # Default_Plus UI for EverQuest Legends!
 
 Default_Plus is mainly an edit of the default UI but with some features from default_modern. I wanted to share the modifications in-case there were other users out there that wanted to use it.
